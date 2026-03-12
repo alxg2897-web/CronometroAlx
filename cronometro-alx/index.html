@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Cronómetro ALX</title>
+
+<meta name="description" content="Cronómetro online con milisegundos">
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<h1 style="text-align:center;">Cronómetro ALX</h1>
+
+<div id="pnl-time" style="text-align:center;margin-top:40px;">
+<span id="lbl-time" style="font-size:70px;">00:00</span>
+<span id="lbl-msec" style="font-size:30px;">.000</span>
+</div>
+
+<div style="text-align:center;margin-top:30px;">
+
+<button id="btn-resume">Iniciar</button>
+<button id="btn-pause">Parar</button>
+<button id="btn-reset">Reiniciar</button>
+<button id="btn-lap">Vuelta</button>
+
+</div>
+
+<table id="tbl-laps" style="margin:auto;margin-top:30px;">
+<thead>
+<tr>
+<th>Vuelta</th>
+<th>Hora</th>
+<th>Tiempo total</th>
+</tr>
+</thead>
+</table>
+
+<!-- SCRIPTS -->
+
+<script src="js/jquery.min.js"></script>
+<script src="js/stopwatch.js"></script>
+<script src="js/main.js"></script>
+
+<script>
+$(function(){
+if(typeof vStopwatch !== "undefined"){
+vStopwatch.init();
+}
+if(typeof App !== "undefined"){
+App.init();
+}
+});
+</script>
+
+</body>
+</html>
